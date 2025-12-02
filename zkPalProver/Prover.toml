@@ -1,0 +1,21 @@
+
+
+amount_in_list = ["10000000000000000000", "10000000000000000000", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+amount_out = "0"
+amount_to_send = "11000000000000000000"
+commitment_list = ["0x05426a63d2b5480021fa6addea32c4873c3990d5b213fcb2124b43f1a34f6cbf", "0xa379a42a6d716b82fcbc1429ac9a53d068090570220f6dab6191d5f7b14173", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+new_commitment_1 = "0x141890430620ab752af2669e69facfe22f9cf121d74576c67b2181570c97f146"
+new_commitment_2 = "0x078e0c943bd5f76ac3ffbe60df1e3d734ea6d37d095f33e367699e596b81fa13"
+new_note_index_sender = "1764132334048"
+new_note_index_recipient = "1764132334047"
+new_secret_sender = "0x9b3f2fad92af251cc734d0f8e35bb5f3570410350d591635"
+new_secret_recipient = "0x7847599469ff809564ff0fa9d21e40fa67115c375a17f158"
+note_index_list = ["1764131962965", "1764132199526", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+nullifier_hashes = ["0xc34b1f5e340eeca573d48341bd273496732e12b20c4adef3", "0x02b3ec632bffbd1ff2b4a72c950483eeb423ff47bed0dbfefa39cc62e5e07f66", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+owner_in = "0x627269616e6275696c646572"
+recipient = "0x6e687162616f"
+recipient_withdraw = "0x070B17dd4ca449Ad789839ebA91B74Ebbd9A0217960161E120f8Ce3f39E08bfD"
+root_id_list = ["1", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+root_list = ["0x1abcd1748dd9efee0f1a988079ae1bf30336c9b2ccb25e179866fab3e0c95fe", "0x1bb1c2ecf65c98fb37fcd970f1e444c577bb08d5858c5650fd8377ed9e87d08", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+secret_in_list = ["0x54f2b80d332325bf9b80061b474014a6b9390ae02764a534", "0xc34b1f5e340eeca573d48341bd273496732e12b20c4adef3", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0"]
+token = "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d"
