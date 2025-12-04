@@ -14,6 +14,9 @@ struct TransactParam {
 trait IZkPal<TContractState> {
     fn set_verifier(ref self: TContractState, verifier: ContractAddress);
     fn set_zkp_verifier(ref self: TContractState, zkp_verifier: ContractAddress);
+    fn set_supported_tokens(
+        ref self: TContractState, tokens: Span<ContractAddress>, is_support: bool,
+    );
     fn shield(ref self: TContractState, commitment: felt252, token: ContractAddress, amount: u256);
     fn transact(
         ref self: TContractState, input: TransactParam, zkp: Span<felt252>, proof: Span<felt252>,
@@ -173,6 +176,15 @@ mod ZkPal {
         fn set_zkp_verifier(ref self: ContractState, zkp_verifier: ContractAddress) {
             self.ownable.assert_only_owner();
             self.zkp_verifier.write(zkp_verifier);
+        }
+
+        fn set_supported_tokens(
+            ref self: ContractState, tokens: Span<ContractAddress>, is_support: bool,
+        ) {
+            self.ownable.assert_only_owner();
+            for token in tokens {
+                self.supported_tokens.entry(*token).write(is_support);
+            }
         }
 
         fn is_supported_token(self: @ContractState, token: ContractAddress) -> bool {
